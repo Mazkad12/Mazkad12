@@ -11,14 +11,14 @@
     <td width="50%" valign="top">
 
 ```ts
-import { Engineer } from "bandung/telkom-univ";
+import { Engineer } from "Bandung";
 
 new Engineer({
   name: "Muhammad Azka Darmawan",
-  handle: "Mazkad",
-  roles: ["Backend", "OffSec", "DevSecOps"],
+  AKA : "Mazkad",
+  roles: ["Web Developer", "OffSec", "DevSecOps"],
   env: ["Arch Linux", "Kali", "WSL 2"],
-  offScreen: ["3x3 speedcubing", "drop-d guitar"],
+  offScreen: ["3x3 speedcubing", "guitarist"],
 }).buildCleanly();
 ```
 
