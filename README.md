@@ -36,7 +36,7 @@ Final-year Information Technology student at **Telkom University** bridging back
   <a href="https://github.com/Mazkad?tab=stars">
     <img src="https://img.shields.io/badge/CTF_Write--ups-161b22?style=flat-square&logo=hackthebox&logoColor=3fb950" alt="CTF Write-ups" />
   </a>
-  <a href="https://www.linkedin.com/in/muhammad-azka-darmawan">
+  <a href="https://www.linkedin.com/in/azka-darmawan/">
     <img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=58a6ff" alt="LinkedIn" />
   </a>
 </p>
