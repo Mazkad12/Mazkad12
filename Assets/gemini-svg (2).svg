@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="84" viewBox="0 0 900 84" fill="none">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="24" y="4" width="852" height="76" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="1" />
+  <line x1="237" y1="20" x2="237" y2="64" stroke="#21262d" stroke-width="1" />
+  <line x1="450" y1="20" x2="450" y2="64" stroke="#21262d" stroke-width="1" />
+  <line x1="663" y1="20" x2="663" y2="64" stroke="#21262d" stroke-width="1" />
+
+  <text x="50" y="39" class="sans" font-size="22" font-weight="700" fill="#e6edf3">10K+</text>
+  <text x="50" y="57" class="mono" font-size="9.5" fill="#6e7681" letter-spacing="0.8">ROWS ETL PIPELINE · PTEN</text>
+
+  <text x="263" y="39" class="sans" font-size="22" font-weight="700" fill="#3fb950">BATCH 5</text>
+  <text x="263" y="57" class="mono" font-size="9.5" fill="#6e7681" letter-spacing="0.8">CISOMETRIC OFFSEC ACADEMY</text>
+
+  <text x="476" y="39" class="sans" font-size="22" font-weight="700" fill="#58a6ff">k-ANON</text>
+  <text x="476" y="57" class="mono" font-size="9.5" fill="#6e7681" letter-spacing="0.8">MONDRIAN + RF ML THESIS</text>
+
+  <text x="689" y="39" class="sans" font-size="22" font-weight="700" fill="#e6edf3">CTF LAB</text>
+  <text x="689" y="57" class="mono" font-size="9.5" fill="#6e7681" letter-spacing="0.8">WEB · FORENSICS · BUG BOUNTY</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="252" viewBox="0 0 900 252" fill="none">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <text x="24" y="23" class="mono" font-size="11" font-weight="700" fill="#3fb950" letter-spacing="1.2">&gt; SELECTED WORK</text>
+  <text x="876" y="23" text-anchor="end" class="mono" font-size="10" fill="#6e7681" letter-spacing="0.8">CURATED · 04 SYSTEMS</text>
+
+  
+  <rect x="24" y="38" width="418" height="96" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="1" />
+  <rect x="40" y="56" width="56" height="56" rx="10" fill="#10241b" stroke="#238636" stroke-width="1" />
+  <path d="M68 69 L81 74 V84 C81 92 75 98 68 100 C61 98 55 92 55 84 V74 L68 69 Z" stroke="#3fb950" stroke-width="2" fill="none" />
+  <circle cx="68" cy="83" r="3" fill="#3fb950" />
+  <text x="112" y="68" class="sans" font-size="14" font-weight="700" fill="#e6edf3">Privacy-Preserving ML Pipeline</text>
+  <text x="112" y="87" class="sans" font-size="11.5" fill="#8b949e">Mondrian k-Anonymity &amp; Random Forest</text>
+  <text x="112" y="102" class="sans" font-size="11.5" fill="#8b949e">utility benchmark on Adult dataset (Thesis)</text>
+  <circle cx="116" cy="118" r="3" fill="#3fb950" />
+  <text x="125" y="121" class="mono" font-size="10" fill="#6e7681">Python · scikit-learn</text>
+
+  
+  <rect x="458" y="38" width="418" height="96" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="1" />
+  <rect x="474" y="56" width="56" height="56" rx="10" fill="#102030" stroke="#1f6feb" stroke-width="1" />
+  <rect x="488" y="72" width="28" height="11" rx="2.5" stroke="#58a6ff" stroke-width="1.8" fill="none" />
+  <rect x="488" y="87" width="28" height="11" rx="2.5" stroke="#58a6ff" stroke-width="1.8" fill="none" />
+  <circle cx="494" cy="77.5" r="1.6" fill="#58a6ff" />
+  <circle cx="494" cy="92.5" r="1.6" fill="#58a6ff" />
+  <text x="546" y="68" class="sans" font-size="14" font-weight="700" fill="#e6edf3">Bidanku</text>
+  <text x="546" y="87" class="sans" font-size="11.5" fill="#8b949e">Digital maternal health backend API</text>
+  <text x="546" y="102" class="sans" font-size="11.5" fill="#8b949e">with JWT auth &amp; email OTP verification</text>
+  <circle cx="550" cy="118" r="3" fill="#58a6ff" />
+  <text x="559" y="121" class="mono" font-size="10" fill="#6e7681">Node.js · Express · MySQL</text>
+
+  
+  <rect x="24" y="148" width="418" height="96" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="1" />
+  <rect x="40" y="166" width="56" height="56" rx="10" fill="#1e1630" stroke="#8957e5" stroke-width="1" />
+  <rect x="54" y="180" width="11" height="11" rx="1.5" stroke="#a371f7" stroke-width="1.8" fill="none" />
+  <rect x="71" y="180" width="11" height="11" rx="1.5" stroke="#a371f7" stroke-width="1.8" fill="none" />
+  <rect x="54" y="197" width="11" height="11" rx="1.5" stroke="#a371f7" stroke-width="1.8" fill="none" />
+  <rect x="72" y="198" width="4" height="4" fill="#a371f7" />
+  <rect x="78" y="204" width="4" height="4" fill="#a371f7" />
+  <text x="112" y="178" class="sans" font-size="14" font-weight="700" fill="#e6edf3">Lync</text>
+  <text x="112" y="197" class="sans" font-size="11.5" fill="#8b949e">Mobile QR scanner &amp; URL shortener</text>
+  <text x="112" y="212" class="sans" font-size="11.5" fill="#8b949e">structured on MVVM architecture</text>
+  <circle cx="116" cy="228" r="3" fill="#a371f7" />
+  <text x="125" y="231" class="mono" font-size="10" fill="#6e7681">Dart · Flutter · Firebase</text>
+
+  
+  <rect x="458" y="148" width="418" height="96" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="1" />
+  <rect x="474" y="166" width="56" height="56" rx="10" fill="#2a1d14" stroke="#bd561d" stroke-width="1" />
+  <path d="M502 180 L516 187 L502 194 L488 187 Z" stroke="#f0883e" stroke-width="1.8" fill="none" />
+  <path d="M488 194 L502 201 L516 194" stroke="#f0883e" stroke-width="1.8" fill="none" />
+  <path d="M488 201 L502 208 L516 201" stroke="#f0883e" stroke-width="1.8" fill="none" />
+  <text x="546" y="178" class="sans" font-size="14" font-weight="700" fill="#e6edf3">DONASIKU</text>
+  <text x="546" y="197" class="sans" font-size="11.5" fill="#8b949e">Full-stack donation management web</text>
+  <text x="546" y="212" class="sans" font-size="11.5" fill="#8b949e">platform with RESTful service layer</text>
+  <circle cx="550" cy="228" r="3" fill="#f0883e" />
+  <text x="559" y="231" class="mono" font-size="10" fill="#6e7681">Java · Spring Boot · React</text>
+</svg>
